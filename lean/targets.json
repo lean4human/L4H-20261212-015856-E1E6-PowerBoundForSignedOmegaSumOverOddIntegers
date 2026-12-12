@@ -24,6 +24,30 @@
           "value": "该幂次界将量化奇数项之间的抵消。结合原文对全和的估计与已有的有限范围验证，可推出孙智伟猜想。"
         }
       },
+      "review": {
+        "boundary_cases": "Eight is admitted. One remains in the finite sum and contributes one. Odd integral upper endpoints are included. The comparison allows equality.",
+        "correspondence": {
+          "conclusion": "The magnitude of the complete odd sum is bounded above by the real power with exponent exactly eighty-one hundredths.",
+          "correspondence": "A positive integer at most the real cutoff is at most its natural floor. The remainder filter selects exactly the odd integers and the factor count gives their signed powers.",
+          "definitions": "The factor count on page one and the odd sum in Equation Two dot One give the factor count, signed base, and index set used in the target.",
+          "hypotheses": "The source cutoff belongs to the real numbers and is at least eight. The article discusses the Riemann hypothesis in surrounding context.",
+          "reviewer": "site-review-9e8tYWBbEq7g5QzR5ACFl88Q6sgGB20ZX5JzPHVk7f0",
+          "scope": "The target captures the pointwise question for the complete range starting at eight. The normalized limiting statement of Conjecture Five dot One has its own source location on page twenty-five.",
+          "source_statement": "The paragraph after Equation Five dot Two on page twenty-four asks for the power bound at every cutoff from eight onward."
+        },
+        "dependencies": "The Lean definition uses Mathlib for real powers, arithmetic factor counts, finite natural intervals, natural floor, and finite summation.",
+        "domains": "The cutoff is real, the sum uses positive natural indices, and each signed term and the outer bound are real.",
+        "evidence": {
+          "audit_sha256": "c06803beebb6102266a9281c7448e28aed003a2b58218c0d07e772a34518ead1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "57dd306b539a36568c7bebded5ddbaa24b7096484d93932f74bb0a05915816ea"
+        },
+        "nonvacuity": "The cutoff eight satisfies the premise. The four terms are one followed by three terms each equal to negative two, and the sum equals negative five.",
+        "preparer": "site-publication-d0107c8264c4cfc580c80128774bd4dced8428b2",
+        "reviewer": "site-review-9e8tYWBbEq7g5QzR5ACFl88Q6sgGB20ZX5JzPHVk7f0",
+        "source_sha256": "ebc218a4b2e4bd943daf60bcac2184cb18e282b2032a9e8e55a9cbace62ff376",
+        "target_digest": "1d3bf105d37aad4b5ee285a6a2de2987598a30333c99f8b8505583a6844c7df9"
+      },
       "source": {
         "authors": [
           "Daniel R. Johnston",
@@ -36,7 +60,7 @@
         "revision": "d0107c8264c4cfc580c80128774bd4dced8428b2",
         "sha256": "ebc218a4b2e4bd943daf60bcac2184cb18e282b2032a9e8e55a9cbace62ff376"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1d3bf105d37aad4b5ee285a6a2de2987598a30333c99f8b8505583a6844c7df9"
     }
   }

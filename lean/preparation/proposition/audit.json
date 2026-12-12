@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The endpoint eight satisfies the premise, and the statement has an unbounded range of cutoffs.",
+      "clause": "cutoff",
+      "conclusion": "Every cutoff satisfying the premise carries the pointwise inequality for its own sum.",
+      "definitions": "The cutoff controls both the set of summed indices and the base of the final power.",
+      "dependencies": "The domain condition uses the usual real order and needs no number theoretic hypothesis.",
+      "hypotheses": "The weak real inequality from eight is the sole premise on the universally quantified cutoff.",
+      "nonvacuity": "The cutoffs eight and eight and a half both satisfy the premise, so the domain is nonempty.",
+      "quantifiers": "The proposition quantifies universally over real cutoffs, including noninteger real values.",
+      "scope_and_credit": "The real universal range agrees with the open problem posed on page twenty-four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The index one is retained. An odd integral upper endpoint is included, and an even endpoint is removed by the parity filter.",
+      "clause": "positive-odd-indices",
+      "conclusion": "The filtered closed interval supplies precisely the positive odd indices of the original sum.",
+      "definitions": "For nonnegative real cutoffs a natural index is at most the cutoff exactly when it is at most its natural floor. Remainder one modulo two expresses oddness.",
+      "dependencies": "The index correspondence uses the natural floor, the inclusive finite interval, and natural number remainder.",
+      "hypotheses": "The cutoff premise implies nonnegativity, which ensures that the natural floor represents the required upper endpoint.",
+      "nonvacuity": "The index one is present at every admissible cutoff and contributes the constant first term.",
+      "quantifiers": "At each admissible cutoff the finite sum uses exactly the natural numbers in the indicated range.",
+      "scope_and_credit": "The index set is the odd restriction in Equation Two dot One of Johnston, Leong, and Tudzi.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The factor count of one is zero, so its summand equals one. A repeated prime contributes once for each occurrence.",
+      "clause": "signed-summand",
+      "conclusion": "The resulting signed powers are added in the real numbers before the absolute value is taken.",
+      "definitions": "Mathlib cardFactors counts the prime factors with multiplicity. The power has real base negative two and a natural exponent.",
+      "dependencies": "The target uses the Mathlib factor count, natural exponentiation of a real base, and finite sum.",
+      "hypotheses": "The preceding interval and parity filter supply positivity and oddness for every index.",
+      "nonvacuity": "The index one supplies an explicit summand, and the index three supplies a negative summand at the first admitted cutoff.",
+      "quantifiers": "The same multiplicity and signed power rule applies to each index of the finite sum.",
+      "scope_and_credit": "The definition of the factor count is on page one, and the signed powers occur in Equation Two dot One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The endpoint eight is included, and the exact exponent and nonstrict order apply throughout the admitted range.",
+      "clause": "power-bound",
+      "conclusion": "The absolute value of the entire signed sum is at most the specified power with coefficient one. Equality is permitted.",
+      "definitions": "The local sum supplies the argument of real absolute value, and the right hand side is a real power with exponent eighty-one hundredths.",
+      "dependencies": "This comparison uses the preceding finite sum, real absolute value, and Mathlib real exponentiation.",
+      "hypotheses": "The cutoff premise gives a positive base for the real power and supplies the complete source domain.",
+      "nonvacuity": "At the endpoint eight the sum uses one, three, five and seven and equals negative five, so the bound compares a genuinely nonzero magnitude.",
+      "quantifiers": "The inequality is asserted separately at every real cutoff allowed by the first clause.",
+      "scope_and_credit": "The exact bound is the question after Equation Five dot Two. The authors present numerical evidence and identify its proof as open in the cited version.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "57dd306b539a36568c7bebded5ddbaa24b7096484d93932f74bb0a05915816ea",
+  "repository": "lean4human/L4H-20261212-015856-E1E6-PowerBoundForSignedOmegaSumOverOddIntegers",
+  "reviewer_operation": "site-review-9e8tYWBbEq7g5QzR5ACFl88Q6sgGB20ZX5JzPHVk7f0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source paragraph specifies the full universal cutoff range and the exact weak bound. The opening definition of the factor count and Equation Two dot One supply all remaining mathematical content. The frozen declaration captures each requirement in the four audited clauses. The numerical evidence, the weaker range mentioned parenthetically, and the conditional discussion around Equation Five dot One explain the context of the question.",
+  "source_digest": "ebc218a4b2e4bd943daf60bcac2184cb18e282b2032a9e8e55a9cbace62ff376",
+  "target_id": "proposition"
+}
