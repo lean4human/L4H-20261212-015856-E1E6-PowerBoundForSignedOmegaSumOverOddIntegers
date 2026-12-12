@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-015856-E1E6-PowerBoundForSignedOmegaSumOverOddIntegers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Prove or disprove that for every real number $x\\ge 8$,\n$$\n|U(x)|\\le x^{0.81}.\n$$",
+          "title": "Power bound for the signed Omega sum over odd integers",
+          "value": "The bound would quantify cancellation among the odd terms. Combined with the paper's estimate for the full sum and the previously verified finite range, it would imply Sun's conjecture."
+        },
+        "zh": {
+          "statement": "证明或否证下列命题。对每个实数 $x\\ge 8$，都有\n$$\n|U(x)|\\le x^{0.81}.\n$$",
+          "title": "奇数上的带符号欧米伽和的幂次界",
+          "value": "该幂次界将量化奇数项之间的抵消。结合原文对全和的估计与已有的有限范围验证，可推出孙智伟猜想。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Daniel R. Johnston",
+          "Nicol Leong",
+          "Sebastian Tudzi"
+        ],
+        "locator": "Page twenty-four, Section Five, subsection One, the paragraph after Equation Five dot Two and before Figure One",
+        "path": "README.md",
+        "prior_credit": "Johnston, Leong, and Tudzi define the odd sum in Section Two, prove logarithmic bounds in Proposition Two dot Ten, and report computations motivating the proposed power bound in Section Five, subsection One.",
+        "revision": "d0107c8264c4cfc580c80128774bd4dced8428b2",
+        "sha256": "ebc218a4b2e4bd943daf60bcac2184cb18e282b2032a9e8e55a9cbace62ff376"
+      },
+      "state": "preparing",
+      "target_digest": "1d3bf105d37aad4b5ee285a6a2de2987598a30333c99f8b8505583a6844c7df9"
+    }
+  }
 }
